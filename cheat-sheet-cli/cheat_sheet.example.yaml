@@ -1,0 +1,82 @@
+- category: Git
+  description: Undo last commit but keep changes
+  command: git reset --soft HEAD~1
+  tags: [git, version-control, undo]
+
+- category: Git
+  description: View commit history with graph
+  command: git log --oneline --graph --all --decorate
+  tags: [git, version-control, log]
+
+- category: Docker
+  description: Remove all stopped containers
+  command: docker container prune -f
+  tags: [docker, cleanup, containers]
+
+- category: Docker
+  description: Build and tag image
+  command: docker build -t myapp:latest .
+  tags: [docker, build, image]
+
+- category: Linux
+  description: Find files modified in last 7 days
+  command: find . -type f -mtime -7
+  tags: [linux, find, files]
+
+- category: Linux
+  description: Check disk usage by directory
+  command: du -h --max-depth=1 | sort -hr
+  tags: [linux, disk, storage]
+
+- category: npm
+  description: Update all dependencies to latest
+  command: npm update --save
+  tags: [npm, nodejs, dependencies]
+
+- category: npm
+  description: Clear cache and reinstall
+  command: |
+    rm -rf node_modules package-lock.json
+    npm cache clean --force
+    npm install
+  tags: [npm, nodejs, troubleshooting]
+
+- category: Kubernetes
+  description: Get all resources in namespace
+  command: kubectl get all -n my-namespace
+  tags: [kubernetes, k8s, resources]
+
+- category: Kubernetes
+  description: Port forward to pod
+  command: kubectl port-forward pod/my-pod 8080:80
+  tags: [kubernetes, k8s, networking, debug]
+
+- category: Python
+  description: Create virtual environment
+  command: python3 -m venv venv && source venv/bin/activate
+  tags: [python, venv, environment]
+
+- category: Python
+  description: Install requirements with pip
+  command: pip install -r requirements.txt
+  tags: [python, pip, dependencies]
+
+- category: tar
+  description: Extract tar.gz archive
+  command: tar -xzvf archive.tar.gz
+  tags: [tar, archive, compression]
+
+- category: tar
+  description: Create tar.gz archive
+  command: tar -czvf archive.tar.gz /path/to/directory
+  tags: [tar, archive, compression]
+
+- category: Network
+  description: Check open ports
+  command: netstat -tuln | grep LISTEN
+  tags: [network, ports, debug]
+
+- category: Network
+  description: Test connection to host and port
+  command: nc -zv hostname 80
+  tags: [network, connectivity, debug]
